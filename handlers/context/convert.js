@@ -27,7 +27,7 @@ exports.run = async (client, interaction) => {
     await interaction.targetMessage.edit({ embeds: [parsedEmbed.toJSON()] });
 
     const replyEmbed = new EmbedBuilder()
-        .setTitle("Succes!")
+        .setTitle("Success!")
         .setDescription("Good job my code didn't break <3")
         .setColor(0x4e2f57);
 
